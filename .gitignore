@@ -1,0 +1,16 @@
+# Based on https://www.toptal.com/developers/gitignore/api/python
+# Note: .venv (uv), .ruff_cache and .pytest_cache self-ignore via their own .gitignore.
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Environments
+.env
+.venv

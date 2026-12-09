@@ -1,0 +1,33 @@
+[project]
+name = "python-base"
+version = "0.1.0"
+description = "Minimal Python project template"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+]
+
+[tool.ruff.lint]
+select = [
+    "E4", "E7", "E9", # pycodestyle errors not covered by the formatter (ruff defaults)
+    "F",    # pyflakes (syntax/logical errors: unused imports, undefined variables)
+    "I",    # isort (import sorting & grouping)
+    "UP",   # pyupgrade (modernize Python syntax, e.g., f-strings)
+    "B",    # flake8-bugbear (bug-prone patterns, mutable defaults)
+    "C4",   # flake8-comprehensions
+    "SIM",  # flake8-simplify (cleaner if-else chains, boolean logic)
+    "PTH",  # flake8-pathlib (prefer pathlib over os.path)
+    "RUF",  # Ruff-specific rules
+    "RET",  # return statement quality
+    "PERF", # Performance
+    "T10",  # flake8-debugger (leftover breakpoint()/pdb)
+]
+
+[tool.pytest]
+testpaths = ["tests"]
+strict = true
