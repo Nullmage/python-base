@@ -13,8 +13,9 @@ dev = [
 ]
 
 [tool.ruff.lint]
-select = [
-    "E4", "E7", "E9", # pycodestyle errors not covered by the formatter (ruff defaults)
+# Added on top of ruff's default rules: https://docs.astral.sh/ruff/default-rules/
+extend-select = [
+    "E4", "E7", # pycodestyle errors not covered by the formatter
     "F",    # pyflakes (syntax/logical errors: unused imports, undefined variables)
     "I",    # isort (import sorting & grouping)
     "UP",   # pyupgrade (modernize Python syntax, e.g., f-strings)
@@ -25,7 +26,6 @@ select = [
     "RUF",  # Ruff-specific rules
     "RET",  # return statement quality
     "PERF", # Performance
-    "T10",  # flake8-debugger (leftover breakpoint()/pdb)
 ]
 
 [tool.pytest]

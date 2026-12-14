@@ -8,3 +8,17 @@ Minimal Python project template using uv, ruff, ty and pytest.
 uv sync
 uv run pre-commit install
 ```
+
+## Usage
+
+```sh
+uv run pytest                      # run tests
+uv run pre-commit run --all-files  # lint, format and type check
+```
+
+CI runs the same commands on every pull request and push to `main`.
+
+## Starting a new project
+
+1. Change `name` and `description` in `pyproject.toml`, and rewrite this README.
+2. Follow the setup steps above. `uv sync` updates `uv.lock` with the new name.
