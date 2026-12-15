@@ -29,6 +29,8 @@ jobs:
       # Runs ruff and ty at the versions pinned in .pre-commit-config.yaml
       - name: Lint, format and type check
         run: uv run pre-commit run --all-files
+        env:
+          SKIP: no-commit-to-branch # CI checks out main on pushes to it
 
       - name: Test
         run: uv run pytest
