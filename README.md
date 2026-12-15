@@ -4,6 +4,8 @@ Minimal Python project template using uv, ruff, ty and pytest.
 
 ## Setup
 
+The only prerequisite is [uv](https://docs.astral.sh/uv/getting-started/installation/), which installs the right Python version itself.
+
 ```sh
 uv sync
 uv run pre-commit install

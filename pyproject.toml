@@ -31,3 +31,5 @@ extend-select = [
 [tool.pytest]
 testpaths = ["tests"]
 strict = true
+addopts = ["-ra"]          # summarize skipped and xfailed tests with their reasons
+filterwarnings = ["error"] # fail on warnings, so deprecations surface early
