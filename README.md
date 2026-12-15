@@ -29,3 +29,9 @@ CI runs the same commands on every pull request and push to `main`.
    ```sh
    gh repo edit --enable-squash-merge --enable-merge-commit=false --enable-rebase-merge=false --delete-branch-on-merge
    ```
+
+4. Protect `main`: require a pull request with passing CI, allow squash merges only, and block force-pushes and deletion. This needs a public repository or GitHub Pro.
+
+   ```sh
+   gh api -X POST 'repos/{owner}/{repo}/rulesets' --input .github/rulesets/protect-main.json
+   ```
