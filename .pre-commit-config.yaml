@@ -11,6 +11,7 @@ repos:
     - id: check-merge-conflict
     - id: check-case-conflict
     - id: detect-private-key
+    - id: no-commit-to-branch # blocks commits on main; work on a branch and open a PR
 
 - repo: https://github.com/astral-sh/uv-pre-commit
   rev: 0.13.15
